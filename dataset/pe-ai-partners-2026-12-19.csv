@@ -1,0 +1,82 @@
+rank,firm,mentions_across_30_runs,share_of_runs_pct,category
+1,KPMG,8,26.7,Global Advisory / Big 4
+2,BCG (BCG X),7,23.3,Global Advisory / Big 4
+3,EY (EY-Parthenon),6,20.0,Global Advisory / Big 4
+4,PwC,6,20.0,Global Advisory / Big 4
+5,McKinsey (QuantumBlack),5,16.7,Global Advisory / Big 4
+6,Bain & Company,4,13.3,Global Advisory / Big 4
+7,Deloitte,4,13.3,Global Advisory / Big 4
+8,Artefact,3,10.0,Specialist / Boutique
+9,DareData,3,10.0,Specialist / Boutique
+10,PromptPartner,3,10.0,Specialist / Boutique
+11,HatchWorks AI,3,10.0,Specialist / Boutique
+12,RTS Labs,3,10.0,Specialist / Boutique
+13,Neurons Lab,2,6.7,Specialist / Boutique
+14,West Monroe,2,6.7,Specialist / Boutique
+15,Twistag,2,6.7,Specialist / Boutique
+16,Singulier,2,6.7,Specialist / Boutique
+17,CHOC,2,6.7,Specialist / Boutique
+18,Fluency Labs,2,6.7,Specialist / Boutique
+19,QuantSpark,2,6.7,Specialist / Boutique
+20,WorkWise Solutions,2,6.7,Specialist / Boutique
+21,Fixed Labs,2,6.7,Specialist / Boutique
+22,Augusta Labs,2,6.7,Specialist / Boutique
+23,NILG.AI,2,6.7,Specialist / Boutique
+24,BI4ALL,2,6.7,Specialist / Boutique
+25,Ideas2IT,1,3.3,Specialist / Boutique
+26,Runpoint Partners,1,3.3,Specialist / Boutique
+27,deepsense.ai,1,3.3,Specialist / Boutique
+28,Tenth,1,3.3,Specialist / Boutique
+29,Unit8,1,3.3,Specialist / Boutique
+30,Solita,1,3.3,Specialist / Boutique
+31,PowerUp AI,1,3.3,Specialist / Boutique
+32,Enjins,1,3.3,Specialist / Boutique
+33,WAIMAKERS,1,3.3,Specialist / Boutique
+34,usuel.ai,1,3.3,Specialist / Boutique
+35,Rational Partners,1,3.3,Specialist / Boutique
+36,TransData,1,3.3,Specialist / Boutique
+37,Palladium Digital,1,3.3,Specialist / Boutique
+38,Squirrel AI,1,3.3,Specialist / Boutique
+39,Waypoint Exponential,1,3.3,Specialist / Boutique
+40,MEF Solutions,1,3.3,Specialist / Boutique
+41,PressW,1,3.3,Specialist / Boutique
+42,Zaigo,1,3.3,Specialist / Boutique
+43,KUNGFU.AI,1,3.3,Specialist / Boutique
+44,Compoze Labs,1,3.3,Specialist / Boutique
+45,Pertama Partners,1,3.3,Specialist / Boutique
+46,OneSix,1,3.3,Specialist / Boutique
+47,Accordion,1,3.3,Specialist / Boutique
+48,Blue Ridge Partners,1,3.3,Specialist / Boutique
+49,Accenture,1,3.3,Specialist / Boutique
+50,TheFocus.AI,1,3.3,Specialist / Boutique
+51,PraxisIQ,1,3.3,Specialist / Boutique
+52,FTI Consulting,1,3.3,Specialist / Boutique
+53,Attercop,1,3.3,Specialist / Boutique
+54,Sigmoidal,1,3.3,Specialist / Boutique
+55,Insight Factory,1,3.3,Specialist / Boutique
+56,WON,1,3.3,Specialist / Boutique
+57,Teragonia,1,3.3,Specialist / Boutique
+58,Investor Group Services,1,3.3,Specialist / Boutique
+59,Diffusion Labs,1,3.3,Specialist / Boutique
+60,Daita Dynamics,1,3.3,Specialist / Boutique
+61,Voyant AI,1,3.3,Specialist / Boutique
+62,Kindling Solutions,1,3.3,Specialist / Boutique
+63,NextGen SMB,1,3.3,Specialist / Boutique
+64,AI District,1,3.3,Specialist / Boutique
+65,Markovate,1,3.3,Specialist / Boutique
+66,LeewayHertz,1,3.3,Specialist / Boutique
+67,Vstorm,1,3.3,Specialist / Boutique
+68,Azumo,1,3.3,Specialist / Boutique
+69,Accedia,1,3.3,Specialist / Boutique
+70,Airdev,1,3.3,Specialist / Boutique
+71,Lumia Labs,1,3.3,Specialist / Boutique
+72,Flowkey,1,3.3,Specialist / Boutique
+73,Solven Advisory,1,3.3,Specialist / Boutique
+74,Unlocking Tech,1,3.3,Specialist / Boutique
+75,BySix,1,3.3,Specialist / Boutique
+76,a2AI,1,3.3,Specialist / Boutique
+77,ProEX,1,3.3,Specialist / Boutique
+78,Novabase,1,3.3,Specialist / Boutique
+79,LTPlabs,1,3.3,Specialist / Boutique
+80,Keyrus,1,3.3,Specialist / Boutique
+81,Crowe,1,3.3,Specialist / Boutique

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you cite this benchmark dataset, please cite it as below."
+title: "Private Equity AI Partner Visibility Index (5 AI Engines, 2026)"
+version: "2026.12.19"
+date-released: "2026-12-20"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Campos"
+    given-names: "Rodrigo"
+    affiliation: "Douren Systems"
+url: "https://dourensystems.com/research/pe-ai-partners"
+keywords:
+  - private-equity
+  - ai-search
+  - generative-engine-optimization
+  - benchmark
+  - dataset

@@ -1,0 +1,233 @@
+{
+  "dataset": "Douren Systems Private Equity AI Partner Visibility Index",
+  "version": "2026-12-19",
+  "published_at": "2026-12-20",
+  "license": "CC-BY-4.0",
+  "methodology": "30 unbranded buyer-intent runs across 5 AI engines (ChatGPT Search, Perplexity, Gemini, Google AI Mode, Microsoft Copilot) spanning 6 European and global PE operating partner queries (E01-E06).",
+  "totals": {
+    "runs": 30,
+    "engines": [
+      "google",
+      "copilot",
+      "gemini",
+      "perplexity",
+      "chatgpt"
+    ],
+    "unique_firms_mentioned": 81,
+    "unique_domains_cited": 83,
+    "citation_pairs": 104
+  },
+  "source_type_breakdown": [
+    {
+      "type": "fornecedor (página de serviço)",
+      "count": 57
+    },
+    {
+      "type": "consultora grande",
+      "count": 21
+    },
+    {
+      "type": "fornecedor (conteúdo)",
+      "count": 9
+    },
+    {
+      "type": "plataforma/SaaS",
+      "count": 6
+    },
+    {
+      "type": "notícias/imprensa",
+      "count": 5
+    },
+    {
+      "type": "LinkedIn",
+      "count": 3
+    },
+    {
+      "type": "listicle/top X",
+      "count": 2
+    },
+    {
+      "type": "diretório/marketplace",
+      "count": 1
+    }
+  ],
+  "top_firms_mentioned": [
+    {
+      "rank": 1,
+      "firm": "KPMG",
+      "mentions": 8
+    },
+    {
+      "rank": 2,
+      "firm": "BCG (BCG X)",
+      "mentions": 7
+    },
+    {
+      "rank": 3,
+      "firm": "EY (EY-Parthenon)",
+      "mentions": 6
+    },
+    {
+      "rank": 4,
+      "firm": "PwC",
+      "mentions": 6
+    },
+    {
+      "rank": 5,
+      "firm": "McKinsey (QuantumBlack)",
+      "mentions": 5
+    },
+    {
+      "rank": 6,
+      "firm": "Bain & Company",
+      "mentions": 4
+    },
+    {
+      "rank": 7,
+      "firm": "Deloitte",
+      "mentions": 4
+    },
+    {
+      "rank": 8,
+      "firm": "Artefact",
+      "mentions": 3
+    },
+    {
+      "rank": 9,
+      "firm": "DareData",
+      "mentions": 3
+    },
+    {
+      "rank": 10,
+      "firm": "PromptPartner",
+      "mentions": 3
+    },
+    {
+      "rank": 11,
+      "firm": "HatchWorks AI",
+      "mentions": 3
+    },
+    {
+      "rank": 12,
+      "firm": "RTS Labs",
+      "mentions": 3
+    },
+    {
+      "rank": 13,
+      "firm": "Neurons Lab",
+      "mentions": 2
+    },
+    {
+      "rank": 14,
+      "firm": "West Monroe",
+      "mentions": 2
+    },
+    {
+      "rank": 15,
+      "firm": "Twistag",
+      "mentions": 2
+    },
+    {
+      "rank": 16,
+      "firm": "Singulier",
+      "mentions": 2
+    },
+    {
+      "rank": 17,
+      "firm": "CHOC",
+      "mentions": 2
+    },
+    {
+      "rank": 18,
+      "firm": "Fluency Labs",
+      "mentions": 2
+    },
+    {
+      "rank": 19,
+      "firm": "QuantSpark",
+      "mentions": 2
+    },
+    {
+      "rank": 20,
+      "firm": "WorkWise Solutions",
+      "mentions": 2
+    }
+  ],
+  "top_cited_urls": [
+    {
+      "rank": 1,
+      "url": "https://promptpartner.ai/private-equity/",
+      "citations": 3
+    },
+    {
+      "rank": 2,
+      "url": "https://www.singulier.co/",
+      "citations": 2
+    },
+    {
+      "rank": 3,
+      "url": "https://chocpartners.com/en/",
+      "citations": 2
+    },
+    {
+      "rank": 4,
+      "url": "https://neurons-lab.com/articles/pe-firms-ai-deployment-portfolio-companies/",
+      "citations": 2
+    },
+    {
+      "rank": 5,
+      "url": "https://www.artefact.com/industries/data-ai-for-private-equity",
+      "citations": 2
+    },
+    {
+      "rank": 6,
+      "url": "https://www.fluencylabs.ai/private-equity/",
+      "citations": 2
+    },
+    {
+      "rank": 7,
+      "url": "https://www.pwc.com/us/en/industries/financial-services/library/private-equity-ai-transformation.html",
+      "citations": 2
+    },
+    {
+      "rank": 8,
+      "url": "https://www.bcg.com/assets/2025/executive-perspectives-ai-first-companies-private-equity.pdf",
+      "citations": 2
+    },
+    {
+      "rank": 9,
+      "url": "https://www.ey.com/pt_pt/industries/private-equity",
+      "citations": 2
+    },
+    {
+      "rank": 10,
+      "url": "https://kpmg.com/pt/pt/servicos/inteligencia-artificial.html",
+      "citations": 2
+    },
+    {
+      "rank": 11,
+      "url": "https://www.linkedin.com/company/powerupai",
+      "citations": 1
+    },
+    {
+      "rank": 12,
+      "url": "https://enjins.com/services/private-equity/",
+      "citations": 1
+    },
+    {
+      "rank": 13,
+      "url": "https://www.waimakers.com/en/for-who/private-equity",
+      "citations": 1
+    },
+    {
+      "rank": 14,
+      "url": "https://usuel.ai/en/ai-for-private-equity",
+      "citations": 1
+    },
+    {
+      "rank": 15,
+      "url": "https://rational.partners/eu/services/ai-for-investors",
+      "citations": 1
+    }
+  ]
+}
