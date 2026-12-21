@@ -1,0 +1,155 @@
+rank,firm,mentions,share_of_answers_pct,ci95_low_pct,ci95_high_pct,answers_as_option,engines,runs_present,questions,type
+1,KPMG,19,21.1,14.0,30.6,15,5,3,5,global_consultancy
+1,BCG (BCG X),19,21.1,14.0,30.6,10,5,3,4,global_consultancy
+3,EY (EY-Parthenon),16,17.8,11.2,26.9,16,4,3,3,global_consultancy
+3,Deloitte,16,17.8,11.2,26.9,12,5,3,4,global_consultancy
+3,PwC,16,17.8,11.2,26.9,9,4,3,4,global_consultancy
+6,DareData,13,14.4,8.6,23.2,13,5,3,3,specialist_ai_firm
+7,McKinsey (QuantumBlack),12,13.3,7.8,21.9,8,5,3,4,global_consultancy
+8,PromptPartner,10,11.1,6.1,19.3,10,3,3,3,specialist_ai_firm
+8,Neurons Lab,10,11.1,6.1,19.3,7,3,3,2,specialist_ai_firm
+10,Bain & Company,9,10.0,5.4,17.9,8,4,3,2,global_consultancy
+11,WorkWise,8,8.9,4.6,16.6,5,3,3,3,specialist_ai_firm
+12,HatchWorks AI,7,7.8,3.8,15.2,7,3,3,2,specialist_ai_firm
+12,NILG.AI,7,7.8,3.8,15.2,7,2,3,2,specialist_ai_firm
+12,RTS Labs,7,7.8,3.8,15.2,7,2,3,2,specialist_ai_firm
+12,QuantSpark,7,7.8,3.8,15.2,6,2,3,2,specialist_ai_firm
+16,Artefact,6,6.7,3.1,13.8,6,2,3,2,specialist_ai_firm
+16,Augusta Labs,6,6.7,3.1,13.8,6,2,3,1,specialist_ai_firm
+16,BI4ALL,6,6.7,3.1,13.8,6,3,3,1,specialist_ai_firm
+16,CHOC,6,6.7,3.1,13.8,6,1,3,2,other
+16,West Monroe,6,6.7,3.1,13.8,6,2,3,2,other
+21,Accenture,5,5.6,2.4,12.4,5,2,3,2,global_consultancy
+21,Fluency Labs,5,5.6,2.4,12.4,5,1,3,2,specialist_ai_firm
+21,LTPlabs,5,5.6,2.4,12.4,5,2,3,2,specialist_ai_firm
+21,OMMAX (Singulier),5,5.6,2.4,12.4,5,2,3,1,other
+21,Accordion,5,5.6,2.4,12.4,4,2,3,3,other
+21,Fixed Labs,5,5.6,2.4,12.4,4,2,2,3,specialist_ai_firm
+21,AlixPartners,5,5.6,2.4,12.4,0,3,3,1,global_consultancy
+28,TransData,4,4.4,1.7,10.9,4,2,3,1,specialist_ai_firm
+28,Opswell,4,4.4,1.7,10.9,2,2,2,2,specialist_ai_firm
+28,Railblocks,4,4.4,1.7,10.9,1,1,2,2,specialist_ai_firm
+31,AI District,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Alvarez & Marsal,3,3.3,1.1,9.3,3,1,2,2,global_consultancy
+31,Attercop,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Balbeisi Labs,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Blue Orange Digital,3,3.3,1.1,9.3,3,1,2,2,specialist_ai_firm
+31,Crowe,3,3.3,1.1,9.3,3,1,3,1,global_consultancy
+31,Daita Dynamics,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Enjins,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Kindling Solutions,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,KUNGFU.AI,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,MEF Solutions,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,NextGen SMB,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,OneSix,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Peepz AI,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Pertama Partners,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,PowerUp AI,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,PressW,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Rational Partners,3,3.3,1.1,9.3,3,1,3,1,other
+31,Runpoint,3,3.3,1.1,9.3,3,2,3,2,specialist_ai_firm
+31,Swift Headway AI,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Tenth,3,3.3,1.1,9.3,3,1,3,2,specialist_ai_firm
+31,TheFocus.AI,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Unlocking Tech,3,3.3,1.1,9.3,3,2,3,1,specialist_ai_firm
+31,usuel.ai,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Volis,3,3.3,1.1,9.3,3,2,2,1,specialist_ai_firm
+31,WAIMAKERS,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Zaigo,3,3.3,1.1,9.3,3,1,3,1,specialist_ai_firm
+31,Blue Ridge Partners,3,3.3,1.1,9.3,1,2,3,2,other
+59,a2AI,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Azumo,2,2.2,0.6,7.7,2,1,2,1,systems_integrator
+59,BigLearn,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,BySix,2,2.2,0.6,7.7,2,2,2,2,specialist_ai_firm
+59,Coforge,2,2.2,0.6,7.7,2,1,2,1,systems_integrator
+59,Crosslake,2,2.2,0.6,7.7,2,1,2,1,other
+59,Cynthia,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Devoteam,2,2.2,0.6,7.7,2,2,2,1,systems_integrator
+59,Elite Team AI,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,GlobalLogic,2,2.2,0.6,7.7,2,1,2,1,systems_integrator
+59,Ideas2IT,2,2.2,0.6,7.7,2,1,2,1,systems_integrator
+59,Insight Factory,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Kelux,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Keyrus,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,LeewayHertz,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Lumia Labs,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,MAIS,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Markovate,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Modgility,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Novabase,2,2.2,0.6,7.7,2,1,2,1,systems_integrator
+59,Plative,2,2.2,0.6,7.7,2,1,2,1,systems_integrator
+59,PraxisIQ,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Ryz Labs,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Symphony,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Twistag,2,2.2,0.6,7.7,2,1,1,2,specialist_ai_firm
+59,Voyant AI,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,Vstorm,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,WON,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,WYnova,2,2.2,0.6,7.7,2,2,2,1,specialist_ai_firm
+59,XRAY.Tech,2,2.2,0.6,7.7,2,1,2,1,specialist_ai_firm
+59,ScopeRight,2,2.2,0.6,7.7,1,1,1,2,specialist_ai_firm
+59,CLA,2,2.2,0.6,7.7,0,1,2,1,other
+91,10Pearls,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Accedia,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Addepto,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Agnosys,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,AI Makers,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,AI Solutions,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,AI Superior,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Airdev,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,AutomateNexus,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Axe Automation,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Axians,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Cleverly,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Closer,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Cognizant,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Compoze Labs,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Data SEA Consulting,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,deepsense.ai,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,DEUS,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Diffusion Labs,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Eloven,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Flowkey,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,flowmondo,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,FTI Consulting,1,1.1,0.2,6.0,1,1,1,1,global_consultancy
+91,InData Labs,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Investor Group Services,1,1.1,0.2,6.0,1,1,1,1,other
+91,IT People Group,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,LayerX,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,LGG Advisors,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Maxiom Technology,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,MEO,1,1.1,0.2,6.0,1,1,1,1,other
+91,Meru AI,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,NextAutomation,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Nodici,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,NOS,1,1.1,0.2,6.0,1,1,1,1,other
+91,Osher Digital,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Palladium Digital,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Precision Data Strategies,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,ProEX,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Proportione,1,1.1,0.2,6.0,1,1,1,1,other
+91,Quisitive,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Roland Berger,1,1.1,0.2,6.0,1,1,1,1,global_consultancy
+91,ScienceSoft,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Shore,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Sigmoidal,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Simplora Tech,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,SoftKraft,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Solita,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Solven Advisory,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Squirrel AI,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Teragonia,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Tip Top Consulting,1,1.1,0.2,6.0,1,1,1,1,other
+91,Tribe AI,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Unit8,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,UNITY,1,1.1,0.2,6.0,1,1,1,1,other
+91,ValIA,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Valtech,1,1.1,0.2,6.0,1,1,1,1,systems_integrator
+91,Vertara,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Waypoint Exponential,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,WovenLight,1,1.1,0.2,6.0,1,1,1,1,specialist_ai_firm
+91,Beyond Elevation,1,1.1,0.2,6.0,0,1,1,1,other
+91,Eleven,1,1.1,0.2,6.0,0,1,1,1,other
+91,Ode,1,1.1,0.2,6.0,0,1,1,1,specialist_ai_firm
+91,Performance Improvement Partners,1,1.1,0.2,6.0,0,1,1,1,other
+91,Persistent Systems,1,1.1,0.2,6.0,0,1,1,1,systems_integrator

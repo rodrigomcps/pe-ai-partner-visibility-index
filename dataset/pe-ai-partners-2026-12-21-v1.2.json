@@ -1,0 +1,7305 @@
+{
+ "dataset": "Douren Systems Private Equity AI Partner Visibility Index",
+ "version": "1.2",
+ "published_at": "2026-12-21",
+ "license": "CC-BY-4.0",
+ "methodology": "90 answers: 6 unbranded private equity buyer-intent questions (E01-E06; 5 in English, 1 in Portuguese) asked to 5 AI engines (ChatGPT Search, Perplexity, Gemini, Google AI Mode, Microsoft Copilot) in 3 separate runs (19 Dec 17:00 UTC, 20 Dec 19:47 UTC, 20 Dec 23:58 UTC). One answer per question, engine and run, collected through the engines' web interfaces from Lisbon. Full answer texts were used (the first run's full-text log replaces the 4,000-character copies used in v1.1). Service firms named in each answer were extracted by an LLM with a fixed rubric (services firms only; tools, funds, media and directories excluded) and checked against the answer text. A firm counts once per answer.",
+ "limitations": [
+  "One answer per question, engine and run. Engines change their answers between runs: the same question and engine shared a median of 25-50% of named firms between runs.",
+  "Five of the six questions are in English and one in Portuguese, so results describe these phrasings, not all PE buyer searches.",
+  "Answers came from logged-in browser sessions in Lisbon; location, account and time can change answers.",
+  "Google AI Mode and Gemini did not expose source URLs, so cited-domain statistics cover ChatGPT, Perplexity and Copilot only (Copilot help pages excluded).",
+  "Douren Systems publishes this dataset and appears in 2 answers; it is excluded from the rankings and disclosed in `publisher_disclosure`."
+ ],
+ "totals": {
+  "answers": 90,
+  "runs": 3,
+  "questions": 6,
+  "engines": [
+   "ChatGPT Search",
+   "Perplexity",
+   "Gemini",
+   "Google AI Mode",
+   "Microsoft Copilot"
+  ],
+  "answers_with_no_firm": 13,
+  "unique_firms_mentioned": 154,
+  "firm_mentions": 465,
+  "unique_domains_cited": 122,
+  "citation_pairs": 306
+ },
+ "top_firms_mentioned": [
+  {
+   "rank": 1,
+   "firm": "KPMG",
+   "canonical": "KPMG",
+   "mentions": 19,
+   "share_of_answers_pct": 21.1,
+   "ci95_low_pct": 14.0,
+   "ci95_high_pct": 30.6,
+   "answers_as_option": 15,
+   "engines": 5,
+   "runs_present": 3,
+   "questions": 5,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 1,
+   "firm": "BCG (BCG X)",
+   "canonical": "BCG",
+   "mentions": 19,
+   "share_of_answers_pct": 21.1,
+   "ci95_low_pct": 14.0,
+   "ci95_high_pct": 30.6,
+   "answers_as_option": 10,
+   "engines": 5,
+   "runs_present": 3,
+   "questions": 4,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 3,
+   "firm": "EY (EY-Parthenon)",
+   "canonical": "EY",
+   "mentions": 16,
+   "share_of_answers_pct": 17.8,
+   "ci95_low_pct": 11.2,
+   "ci95_high_pct": 26.9,
+   "answers_as_option": 16,
+   "engines": 4,
+   "runs_present": 3,
+   "questions": 3,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 3,
+   "firm": "Deloitte",
+   "canonical": "Deloitte",
+   "mentions": 16,
+   "share_of_answers_pct": 17.8,
+   "ci95_low_pct": 11.2,
+   "ci95_high_pct": 26.9,
+   "answers_as_option": 12,
+   "engines": 5,
+   "runs_present": 3,
+   "questions": 4,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 3,
+   "firm": "PwC",
+   "canonical": "PwC",
+   "mentions": 16,
+   "share_of_answers_pct": 17.8,
+   "ci95_low_pct": 11.2,
+   "ci95_high_pct": 26.9,
+   "answers_as_option": 9,
+   "engines": 4,
+   "runs_present": 3,
+   "questions": 4,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 6,
+   "firm": "DareData",
+   "canonical": "DareData",
+   "mentions": 13,
+   "share_of_answers_pct": 14.4,
+   "ci95_low_pct": 8.6,
+   "ci95_high_pct": 23.2,
+   "answers_as_option": 13,
+   "engines": 5,
+   "runs_present": 3,
+   "questions": 3,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 7,
+   "firm": "McKinsey (QuantumBlack)",
+   "canonical": "McKinsey",
+   "mentions": 12,
+   "share_of_answers_pct": 13.3,
+   "ci95_low_pct": 7.8,
+   "ci95_high_pct": 21.9,
+   "answers_as_option": 8,
+   "engines": 5,
+   "runs_present": 3,
+   "questions": 4,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 8,
+   "firm": "PromptPartner",
+   "canonical": "PromptPartner",
+   "mentions": 10,
+   "share_of_answers_pct": 11.1,
+   "ci95_low_pct": 6.1,
+   "ci95_high_pct": 19.3,
+   "answers_as_option": 10,
+   "engines": 3,
+   "runs_present": 3,
+   "questions": 3,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 8,
+   "firm": "Neurons Lab",
+   "canonical": "Neurons Lab",
+   "mentions": 10,
+   "share_of_answers_pct": 11.1,
+   "ci95_low_pct": 6.1,
+   "ci95_high_pct": 19.3,
+   "answers_as_option": 7,
+   "engines": 3,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 10,
+   "firm": "Bain & Company",
+   "canonical": "Bain",
+   "mentions": 9,
+   "share_of_answers_pct": 10.0,
+   "ci95_low_pct": 5.4,
+   "ci95_high_pct": 17.9,
+   "answers_as_option": 8,
+   "engines": 4,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 11,
+   "firm": "WorkWise",
+   "canonical": "WorkWise",
+   "mentions": 8,
+   "share_of_answers_pct": 8.9,
+   "ci95_low_pct": 4.6,
+   "ci95_high_pct": 16.6,
+   "answers_as_option": 5,
+   "engines": 3,
+   "runs_present": 3,
+   "questions": 3,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 12,
+   "firm": "HatchWorks AI",
+   "canonical": "HatchWorks AI",
+   "mentions": 7,
+   "share_of_answers_pct": 7.8,
+   "ci95_low_pct": 3.8,
+   "ci95_high_pct": 15.2,
+   "answers_as_option": 7,
+   "engines": 3,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 12,
+   "firm": "NILG.AI",
+   "canonical": "NILG.AI",
+   "mentions": 7,
+   "share_of_answers_pct": 7.8,
+   "ci95_low_pct": 3.8,
+   "ci95_high_pct": 15.2,
+   "answers_as_option": 7,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 12,
+   "firm": "RTS Labs",
+   "canonical": "RTS Labs",
+   "mentions": 7,
+   "share_of_answers_pct": 7.8,
+   "ci95_low_pct": 3.8,
+   "ci95_high_pct": 15.2,
+   "answers_as_option": 7,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 12,
+   "firm": "QuantSpark",
+   "canonical": "QuantSpark",
+   "mentions": 7,
+   "share_of_answers_pct": 7.8,
+   "ci95_low_pct": 3.8,
+   "ci95_high_pct": 15.2,
+   "answers_as_option": 6,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 16,
+   "firm": "Artefact",
+   "canonical": "Artefact",
+   "mentions": 6,
+   "share_of_answers_pct": 6.7,
+   "ci95_low_pct": 3.1,
+   "ci95_high_pct": 13.8,
+   "answers_as_option": 6,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 16,
+   "firm": "Augusta Labs",
+   "canonical": "Augusta Labs",
+   "mentions": 6,
+   "share_of_answers_pct": 6.7,
+   "ci95_low_pct": 3.1,
+   "ci95_high_pct": 13.8,
+   "answers_as_option": 6,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 16,
+   "firm": "BI4ALL",
+   "canonical": "BI4ALL",
+   "mentions": 6,
+   "share_of_answers_pct": 6.7,
+   "ci95_low_pct": 3.1,
+   "ci95_high_pct": 13.8,
+   "answers_as_option": 6,
+   "engines": 3,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 16,
+   "firm": "CHOC",
+   "canonical": "CHOC",
+   "mentions": 6,
+   "share_of_answers_pct": 6.7,
+   "ci95_low_pct": 3.1,
+   "ci95_high_pct": 13.8,
+   "answers_as_option": 6,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "other"
+  },
+  {
+   "rank": 16,
+   "firm": "West Monroe",
+   "canonical": "West Monroe",
+   "mentions": 6,
+   "share_of_answers_pct": 6.7,
+   "ci95_low_pct": 3.1,
+   "ci95_high_pct": 13.8,
+   "answers_as_option": 6,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "other"
+  },
+  {
+   "rank": 21,
+   "firm": "Accenture",
+   "canonical": "Accenture",
+   "mentions": 5,
+   "share_of_answers_pct": 5.6,
+   "ci95_low_pct": 2.4,
+   "ci95_high_pct": 12.4,
+   "answers_as_option": 5,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 21,
+   "firm": "Fluency Labs",
+   "canonical": "Fluency Labs",
+   "mentions": 5,
+   "share_of_answers_pct": 5.6,
+   "ci95_low_pct": 2.4,
+   "ci95_high_pct": 12.4,
+   "answers_as_option": 5,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 21,
+   "firm": "LTPlabs",
+   "canonical": "LTPlabs",
+   "mentions": 5,
+   "share_of_answers_pct": 5.6,
+   "ci95_low_pct": 2.4,
+   "ci95_high_pct": 12.4,
+   "answers_as_option": 5,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 21,
+   "firm": "OMMAX (Singulier)",
+   "canonical": "OMMAX",
+   "mentions": 5,
+   "share_of_answers_pct": 5.6,
+   "ci95_low_pct": 2.4,
+   "ci95_high_pct": 12.4,
+   "answers_as_option": 5,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 21,
+   "firm": "Accordion",
+   "canonical": "Accordion",
+   "mentions": 5,
+   "share_of_answers_pct": 5.6,
+   "ci95_low_pct": 2.4,
+   "ci95_high_pct": 12.4,
+   "answers_as_option": 4,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 3,
+   "type": "other"
+  },
+  {
+   "rank": 21,
+   "firm": "Fixed Labs",
+   "canonical": "Fixed Labs",
+   "mentions": 5,
+   "share_of_answers_pct": 5.6,
+   "ci95_low_pct": 2.4,
+   "ci95_high_pct": 12.4,
+   "answers_as_option": 4,
+   "engines": 2,
+   "runs_present": 2,
+   "questions": 3,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 21,
+   "firm": "AlixPartners",
+   "canonical": "AlixPartners",
+   "mentions": 5,
+   "share_of_answers_pct": 5.6,
+   "ci95_low_pct": 2.4,
+   "ci95_high_pct": 12.4,
+   "answers_as_option": 0,
+   "engines": 3,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 28,
+   "firm": "TransData",
+   "canonical": "TransData",
+   "mentions": 4,
+   "share_of_answers_pct": 4.4,
+   "ci95_low_pct": 1.7,
+   "ci95_high_pct": 10.9,
+   "answers_as_option": 4,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 28,
+   "firm": "Opswell",
+   "canonical": "Opswell",
+   "mentions": 4,
+   "share_of_answers_pct": 4.4,
+   "ci95_low_pct": 1.7,
+   "ci95_high_pct": 10.9,
+   "answers_as_option": 2,
+   "engines": 2,
+   "runs_present": 2,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 28,
+   "firm": "Railblocks",
+   "canonical": "Railblocks",
+   "mentions": 4,
+   "share_of_answers_pct": 4.4,
+   "ci95_low_pct": 1.7,
+   "ci95_high_pct": 10.9,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "AI District",
+   "canonical": "AI District",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Alvarez & Marsal",
+   "canonical": "Alvarez & Marsal",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 2,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 31,
+   "firm": "Attercop",
+   "canonical": "Attercop",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Balbeisi Labs",
+   "canonical": "Balbeisi Labs",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Blue Orange Digital",
+   "canonical": "Blue Orange Digital",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Crowe",
+   "canonical": "Crowe",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 31,
+   "firm": "Daita Dynamics",
+   "canonical": "Daita Dynamics",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Enjins",
+   "canonical": "Enjins",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Kindling Solutions",
+   "canonical": "Kindling Solutions",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "KUNGFU.AI",
+   "canonical": "KUNGFU.AI",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "MEF Solutions",
+   "canonical": "MEF Solutions",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "NextGen SMB",
+   "canonical": "NextGen SMB",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "OneSix",
+   "canonical": "OneSix",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Peepz AI",
+   "canonical": "Peepz AI",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Pertama Partners",
+   "canonical": "Pertama Partners",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "PowerUp AI",
+   "canonical": "PowerUp AI",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "PressW",
+   "canonical": "PressW",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Rational Partners",
+   "canonical": "Rational Partners",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 31,
+   "firm": "Runpoint",
+   "canonical": "Runpoint",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Swift Headway AI",
+   "canonical": "Swift Headway AI",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Tenth",
+   "canonical": "Tenth",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "TheFocus.AI",
+   "canonical": "TheFocus.AI",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Unlocking Tech",
+   "canonical": "Unlocking Tech",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "usuel.ai",
+   "canonical": "usuel.ai",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Volis",
+   "canonical": "Volis",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 2,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "WAIMAKERS",
+   "canonical": "WAIMAKERS",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Zaigo",
+   "canonical": "Zaigo",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 3,
+   "engines": 1,
+   "runs_present": 3,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 31,
+   "firm": "Blue Ridge Partners",
+   "canonical": "Blue Ridge Partners",
+   "mentions": 3,
+   "share_of_answers_pct": 3.3,
+   "ci95_low_pct": 1.1,
+   "ci95_high_pct": 9.3,
+   "answers_as_option": 1,
+   "engines": 2,
+   "runs_present": 3,
+   "questions": 2,
+   "type": "other"
+  },
+  {
+   "rank": 59,
+   "firm": "a2AI",
+   "canonical": "a2AI",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Azumo",
+   "canonical": "Azumo",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 59,
+   "firm": "BigLearn",
+   "canonical": "BigLearn",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "BySix",
+   "canonical": "BySix",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 2,
+   "runs_present": 2,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Coforge",
+   "canonical": "Coforge",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 59,
+   "firm": "Crosslake",
+   "canonical": "Crosslake",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 59,
+   "firm": "Cynthia",
+   "canonical": "Cynthia",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Devoteam",
+   "canonical": "Devoteam",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 2,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 59,
+   "firm": "Elite Team AI",
+   "canonical": "Elite Team AI",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "GlobalLogic",
+   "canonical": "GlobalLogic",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 59,
+   "firm": "Ideas2IT",
+   "canonical": "Ideas2IT",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 59,
+   "firm": "Insight Factory",
+   "canonical": "Insight Factory",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Kelux",
+   "canonical": "Kelux",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Keyrus",
+   "canonical": "Keyrus",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "LeewayHertz",
+   "canonical": "LeewayHertz",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Lumia Labs",
+   "canonical": "Lumia Labs",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "MAIS",
+   "canonical": "MAIS",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Markovate",
+   "canonical": "Markovate",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Modgility",
+   "canonical": "Modgility",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Novabase",
+   "canonical": "Novabase",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 59,
+   "firm": "Plative",
+   "canonical": "Plative",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 59,
+   "firm": "PraxisIQ",
+   "canonical": "PraxisIQ",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Ryz Labs",
+   "canonical": "Ryz Labs",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Symphony",
+   "canonical": "Symphony",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Twistag",
+   "canonical": "Twistag",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Voyant AI",
+   "canonical": "Voyant AI",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "Vstorm",
+   "canonical": "Vstorm",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "WON",
+   "canonical": "WON",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "WYnova",
+   "canonical": "WYnova",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 2,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "XRAY.Tech",
+   "canonical": "XRAY.Tech",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 2,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "ScopeRight",
+   "canonical": "ScopeRight",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 2,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 59,
+   "firm": "CLA",
+   "canonical": "CLA",
+   "mentions": 2,
+   "share_of_answers_pct": 2.2,
+   "ci95_low_pct": 0.6,
+   "ci95_high_pct": 7.7,
+   "answers_as_option": 0,
+   "engines": 1,
+   "runs_present": 2,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "10Pearls",
+   "canonical": "10Pearls",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Accedia",
+   "canonical": "Accedia",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Addepto",
+   "canonical": "Addepto",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Agnosys",
+   "canonical": "Agnosys",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "AI Makers",
+   "canonical": "AI Makers",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "AI Solutions",
+   "canonical": "AI Solutions",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "AI Superior",
+   "canonical": "AI Superior",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Airdev",
+   "canonical": "Airdev",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "AutomateNexus",
+   "canonical": "AutomateNexus",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Axe Automation",
+   "canonical": "Axe Automation",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Axians",
+   "canonical": "Axians",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Cleverly",
+   "canonical": "Cleverly",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Closer",
+   "canonical": "Closer",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Cognizant",
+   "canonical": "Cognizant",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Compoze Labs",
+   "canonical": "Compoze Labs",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Data SEA Consulting",
+   "canonical": "Data SEA Consulting",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "deepsense.ai",
+   "canonical": "deepsense.ai",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "DEUS",
+   "canonical": "DEUS",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Diffusion Labs",
+   "canonical": "Diffusion Labs",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Eloven",
+   "canonical": "Eloven",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Flowkey",
+   "canonical": "Flowkey",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "flowmondo",
+   "canonical": "flowmondo",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "FTI Consulting",
+   "canonical": "FTI Consulting",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 91,
+   "firm": "InData Labs",
+   "canonical": "InData Labs",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Investor Group Services",
+   "canonical": "Investor Group Services",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "IT People Group",
+   "canonical": "IT People Group",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "LayerX",
+   "canonical": "LayerX",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "LGG Advisors",
+   "canonical": "LGG Advisors",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Maxiom Technology",
+   "canonical": "Maxiom Technology",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "MEO",
+   "canonical": "MEO",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "Meru AI",
+   "canonical": "Meru AI",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "NextAutomation",
+   "canonical": "NextAutomation",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Nodici",
+   "canonical": "Nodici",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "NOS",
+   "canonical": "NOS",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "Osher Digital",
+   "canonical": "Osher Digital",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Palladium Digital",
+   "canonical": "Palladium Digital",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Precision Data Strategies",
+   "canonical": "Precision Data Strategies",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "ProEX",
+   "canonical": "ProEX",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Proportione",
+   "canonical": "Proportione",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "Quisitive",
+   "canonical": "Quisitive",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Roland Berger",
+   "canonical": "Roland Berger",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "global_consultancy"
+  },
+  {
+   "rank": 91,
+   "firm": "ScienceSoft",
+   "canonical": "ScienceSoft",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Shore",
+   "canonical": "Shore",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Sigmoidal",
+   "canonical": "Sigmoidal",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Simplora Tech",
+   "canonical": "Simplora Tech",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "SoftKraft",
+   "canonical": "SoftKraft",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Solita",
+   "canonical": "Solita",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Solven Advisory",
+   "canonical": "Solven Advisory",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Squirrel AI",
+   "canonical": "Squirrel AI",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Teragonia",
+   "canonical": "Teragonia",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Tip Top Consulting",
+   "canonical": "Tip Top Consulting",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "Tribe AI",
+   "canonical": "Tribe AI",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Unit8",
+   "canonical": "Unit8",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "UNITY",
+   "canonical": "UNITY",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "ValIA",
+   "canonical": "ValIA",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Valtech",
+   "canonical": "Valtech",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  },
+  {
+   "rank": 91,
+   "firm": "Vertara",
+   "canonical": "Vertara",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Waypoint Exponential",
+   "canonical": "Waypoint Exponential",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "WovenLight",
+   "canonical": "WovenLight",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 1,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Beyond Elevation",
+   "canonical": "Beyond Elevation",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 0,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "Eleven",
+   "canonical": "Eleven",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 0,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "Ode",
+   "canonical": "Ode",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 0,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "specialist_ai_firm"
+  },
+  {
+   "rank": 91,
+   "firm": "Performance Improvement Partners",
+   "canonical": "Performance Improvement Partners",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 0,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "other"
+  },
+  {
+   "rank": 91,
+   "firm": "Persistent Systems",
+   "canonical": "Persistent Systems",
+   "mentions": 1,
+   "share_of_answers_pct": 1.1,
+   "ci95_low_pct": 0.2,
+   "ci95_high_pct": 6.0,
+   "answers_as_option": 0,
+   "engines": 1,
+   "runs_present": 1,
+   "questions": 1,
+   "type": "systems_integrator"
+  }
+ ],
+ "top10_by_engine": {
+  "ChatGPT Search": [
+   {
+    "rank": 1,
+    "firm": "NILG.AI",
+    "canonical": "NILG.AI",
+    "mentions": 6,
+    "share_of_answers_pct": 33.3,
+    "ci95_low_pct": 16.3,
+    "ci95_high_pct": 56.3,
+    "answers_as_option": 6,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 2,
+    "firm": "Artefact",
+    "canonical": "Artefact",
+    "mentions": 5,
+    "share_of_answers_pct": 27.8,
+    "ci95_low_pct": 12.5,
+    "ci95_high_pct": 50.9,
+    "answers_as_option": 5,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 2,
+    "firm": "DareData",
+    "canonical": "DareData",
+    "mentions": 5,
+    "share_of_answers_pct": 27.8,
+    "ci95_low_pct": 12.5,
+    "ci95_high_pct": 50.9,
+    "answers_as_option": 5,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 3,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 2,
+    "firm": "Fluency Labs",
+    "canonical": "Fluency Labs",
+    "mentions": 5,
+    "share_of_answers_pct": 27.8,
+    "ci95_low_pct": 12.5,
+    "ci95_high_pct": 50.9,
+    "answers_as_option": 5,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 2,
+    "firm": "PwC",
+    "canonical": "PwC",
+    "mentions": 5,
+    "share_of_answers_pct": 27.8,
+    "ci95_low_pct": 12.5,
+    "ci95_high_pct": 50.9,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 3,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 6,
+    "firm": "LTPlabs",
+    "canonical": "LTPlabs",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 4,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 6,
+    "firm": "KPMG",
+    "canonical": "KPMG",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 6,
+    "firm": "QuantSpark",
+    "canonical": "QuantSpark",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 6,
+    "firm": "BCG (BCG X)",
+    "canonical": "BCG",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 0,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 10,
+    "firm": "Attercop",
+    "canonical": "Attercop",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   }
+  ],
+  "Perplexity": [
+   {
+    "rank": 1,
+    "firm": "CHOC",
+    "canonical": "CHOC",
+    "mentions": 6,
+    "share_of_answers_pct": 33.3,
+    "ci95_low_pct": 16.3,
+    "ci95_high_pct": 56.3,
+    "answers_as_option": 6,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "other"
+   },
+   {
+    "rank": 1,
+    "firm": "PromptPartner",
+    "canonical": "PromptPartner",
+    "mentions": 6,
+    "share_of_answers_pct": 33.3,
+    "ci95_low_pct": 16.3,
+    "ci95_high_pct": 56.3,
+    "answers_as_option": 6,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 1,
+    "firm": "Neurons Lab",
+    "canonical": "Neurons Lab",
+    "mentions": 6,
+    "share_of_answers_pct": 33.3,
+    "ci95_low_pct": 16.3,
+    "ci95_high_pct": 56.3,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 4,
+    "firm": "Deloitte",
+    "canonical": "Deloitte",
+    "mentions": 5,
+    "share_of_answers_pct": 27.8,
+    "ci95_low_pct": 12.5,
+    "ci95_high_pct": 50.9,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 5,
+    "firm": "AI District",
+    "canonical": "AI District",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "Augusta Labs",
+    "canonical": "Augusta Labs",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "Balbeisi Labs",
+    "canonical": "Balbeisi Labs",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "Daita Dynamics",
+    "canonical": "Daita Dynamics",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "DareData",
+    "canonical": "DareData",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "Enjins",
+    "canonical": "Enjins",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   }
+  ],
+  "Gemini": [
+   {
+    "rank": 1,
+    "firm": "EY (EY-Parthenon)",
+    "canonical": "EY",
+    "mentions": 7,
+    "share_of_answers_pct": 38.9,
+    "ci95_low_pct": 20.3,
+    "ci95_high_pct": 61.4,
+    "answers_as_option": 7,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 3,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 1,
+    "firm": "BCG (BCG X)",
+    "canonical": "BCG",
+    "mentions": 7,
+    "share_of_answers_pct": 38.9,
+    "ci95_low_pct": 20.3,
+    "ci95_high_pct": 61.4,
+    "answers_as_option": 6,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 3,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 3,
+    "firm": "McKinsey (QuantumBlack)",
+    "canonical": "McKinsey",
+    "mentions": 6,
+    "share_of_answers_pct": 33.3,
+    "ci95_low_pct": 16.3,
+    "ci95_high_pct": 56.3,
+    "answers_as_option": 6,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 4,
+    "firm": "Deloitte",
+    "canonical": "Deloitte",
+    "mentions": 5,
+    "share_of_answers_pct": 27.8,
+    "ci95_low_pct": 12.5,
+    "ci95_high_pct": 50.9,
+    "answers_as_option": 5,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 5,
+    "firm": "Accordion",
+    "canonical": "Accordion",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 4,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "other"
+   },
+   {
+    "rank": 5,
+    "firm": "Bain & Company",
+    "canonical": "Bain",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 4,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 5,
+    "firm": "KPMG",
+    "canonical": "KPMG",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 4,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 5,
+    "firm": "RTS Labs",
+    "canonical": "RTS Labs",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 4,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "WorkWise",
+    "canonical": "WorkWise",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 3,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "Railblocks",
+    "canonical": "Railblocks",
+    "mentions": 4,
+    "share_of_answers_pct": 22.2,
+    "ci95_low_pct": 9.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   }
+  ],
+  "Google AI Mode": [
+   {
+    "rank": 1,
+    "firm": "PwC",
+    "canonical": "PwC",
+    "mentions": 5,
+    "share_of_answers_pct": 27.8,
+    "ci95_low_pct": 12.5,
+    "ci95_high_pct": 50.9,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 3,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 2,
+    "firm": "Crowe",
+    "canonical": "Crowe",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 2,
+    "firm": "EY (EY-Parthenon)",
+    "canonical": "EY",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 2,
+    "firm": "Neurons Lab",
+    "canonical": "Neurons Lab",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 2,
+    "firm": "West Monroe",
+    "canonical": "West Monroe",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "other"
+   },
+   {
+    "rank": 6,
+    "firm": "Accenture",
+    "canonical": "Accenture",
+    "mentions": 2,
+    "share_of_answers_pct": 11.1,
+    "ci95_low_pct": 3.1,
+    "ci95_high_pct": 32.8,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 6,
+    "firm": "Deloitte",
+    "canonical": "Deloitte",
+    "mentions": 2,
+    "share_of_answers_pct": 11.1,
+    "ci95_low_pct": 3.1,
+    "ci95_high_pct": 32.8,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 6,
+    "firm": "Ideas2IT",
+    "canonical": "Ideas2IT",
+    "mentions": 2,
+    "share_of_answers_pct": 11.1,
+    "ci95_low_pct": 3.1,
+    "ci95_high_pct": 32.8,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "systems_integrator"
+   },
+   {
+    "rank": 6,
+    "firm": "KPMG",
+    "canonical": "KPMG",
+    "mentions": 2,
+    "share_of_answers_pct": 11.1,
+    "ci95_low_pct": 3.1,
+    "ci95_high_pct": 32.8,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 2,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 6,
+    "firm": "Runpoint",
+    "canonical": "Runpoint",
+    "mentions": 2,
+    "share_of_answers_pct": 11.1,
+    "ci95_low_pct": 3.1,
+    "ci95_high_pct": 32.8,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   }
+  ],
+  "Microsoft Copilot": [
+   {
+    "rank": 1,
+    "firm": "BCG (BCG X)",
+    "canonical": "BCG",
+    "mentions": 6,
+    "share_of_answers_pct": 33.3,
+    "ci95_low_pct": 16.3,
+    "ci95_high_pct": 56.3,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 3,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 1,
+    "firm": "KPMG",
+    "canonical": "KPMG",
+    "mentions": 6,
+    "share_of_answers_pct": 33.3,
+    "ci95_low_pct": 16.3,
+    "ci95_high_pct": 56.3,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 3,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 3,
+    "firm": "Bain & Company",
+    "canonical": "Bain",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 3,
+    "firm": "Deloitte",
+    "canonical": "Deloitte",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 3,
+    "firm": "RTS Labs",
+    "canonical": "RTS Labs",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 3,
+    "firm": "TheFocus.AI",
+    "canonical": "TheFocus.AI",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 3,
+    "firm": "PwC",
+    "canonical": "PwC",
+    "mentions": 3,
+    "share_of_answers_pct": 16.7,
+    "ci95_low_pct": 5.8,
+    "ci95_high_pct": 39.2,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 3,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 8,
+    "firm": "a2AI",
+    "canonical": "a2AI",
+    "mentions": 2,
+    "share_of_answers_pct": 11.1,
+    "ci95_low_pct": 3.1,
+    "ci95_high_pct": 32.8,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 8,
+    "firm": "BI4ALL",
+    "canonical": "BI4ALL",
+    "mentions": 2,
+    "share_of_answers_pct": 11.1,
+    "ci95_low_pct": 3.1,
+    "ci95_high_pct": 32.8,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 8,
+    "firm": "HatchWorks AI",
+    "canonical": "HatchWorks AI",
+    "mentions": 2,
+    "share_of_answers_pct": 11.1,
+    "ci95_low_pct": 3.1,
+    "ci95_high_pct": 32.8,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 2,
+    "type": "specialist_ai_firm"
+   }
+  ]
+ },
+ "portugal_question_E06": {
+  "label": "E06 (Portugal, Portuguese)",
+  "answers": 15,
+  "firms": [
+   {
+    "rank": 1,
+    "firm": "KPMG",
+    "canonical": "KPMG",
+    "mentions": 13,
+    "share_of_answers_pct": 86.7,
+    "ci95_low_pct": 62.1,
+    "ci95_high_pct": 96.3,
+    "answers_as_option": 13,
+    "engines": 5,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 2,
+    "firm": "EY (EY-Parthenon)",
+    "canonical": "EY",
+    "mentions": 10,
+    "share_of_answers_pct": 66.7,
+    "ci95_low_pct": 41.7,
+    "ci95_high_pct": 84.8,
+    "answers_as_option": 10,
+    "engines": 4,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 3,
+    "firm": "DareData",
+    "canonical": "DareData",
+    "mentions": 7,
+    "share_of_answers_pct": 46.7,
+    "ci95_low_pct": 24.8,
+    "ci95_high_pct": 69.9,
+    "answers_as_option": 7,
+    "engines": 4,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 3,
+    "firm": "PwC",
+    "canonical": "PwC",
+    "mentions": 7,
+    "share_of_answers_pct": 46.7,
+    "ci95_low_pct": 24.8,
+    "ci95_high_pct": 69.9,
+    "answers_as_option": 7,
+    "engines": 4,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 5,
+    "firm": "Augusta Labs",
+    "canonical": "Augusta Labs",
+    "mentions": 6,
+    "share_of_answers_pct": 40.0,
+    "ci95_low_pct": 19.8,
+    "ci95_high_pct": 64.3,
+    "answers_as_option": 6,
+    "engines": 2,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "BI4ALL",
+    "canonical": "BI4ALL",
+    "mentions": 6,
+    "share_of_answers_pct": 40.0,
+    "ci95_low_pct": 19.8,
+    "ci95_high_pct": 64.3,
+    "answers_as_option": 6,
+    "engines": 3,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 5,
+    "firm": "Deloitte",
+    "canonical": "Deloitte",
+    "mentions": 6,
+    "share_of_answers_pct": 40.0,
+    "ci95_low_pct": 19.8,
+    "ci95_high_pct": 64.3,
+    "answers_as_option": 6,
+    "engines": 3,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 8,
+    "firm": "LTPlabs",
+    "canonical": "LTPlabs",
+    "mentions": 4,
+    "share_of_answers_pct": 26.7,
+    "ci95_low_pct": 10.9,
+    "ci95_high_pct": 52.0,
+    "answers_as_option": 4,
+    "engines": 2,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 8,
+    "firm": "NILG.AI",
+    "canonical": "NILG.AI",
+    "mentions": 4,
+    "share_of_answers_pct": 26.7,
+    "ci95_low_pct": 10.9,
+    "ci95_high_pct": 52.0,
+    "answers_as_option": 4,
+    "engines": 2,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 10,
+    "firm": "Crowe",
+    "canonical": "Crowe",
+    "mentions": 3,
+    "share_of_answers_pct": 20.0,
+    "ci95_low_pct": 7.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 10,
+    "firm": "PromptPartner",
+    "canonical": "PromptPartner",
+    "mentions": 3,
+    "share_of_answers_pct": 20.0,
+    "ci95_low_pct": 7.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 3,
+    "engines": 1,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 10,
+    "firm": "Unlocking Tech",
+    "canonical": "Unlocking Tech",
+    "mentions": 3,
+    "share_of_answers_pct": 20.0,
+    "ci95_low_pct": 7.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 3,
+    "engines": 2,
+    "runs_present": 3,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 10,
+    "firm": "Volis",
+    "canonical": "Volis",
+    "mentions": 3,
+    "share_of_answers_pct": 20.0,
+    "ci95_low_pct": 7.0,
+    "ci95_high_pct": 45.2,
+    "answers_as_option": 3,
+    "engines": 2,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 14,
+    "firm": "a2AI",
+    "canonical": "a2AI",
+    "mentions": 2,
+    "share_of_answers_pct": 13.3,
+    "ci95_low_pct": 3.7,
+    "ci95_high_pct": 37.9,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 14,
+    "firm": "Accenture",
+    "canonical": "Accenture",
+    "mentions": 2,
+    "share_of_answers_pct": 13.3,
+    "ci95_low_pct": 3.7,
+    "ci95_high_pct": 37.9,
+    "answers_as_option": 2,
+    "engines": 2,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "global_consultancy"
+   },
+   {
+    "rank": 14,
+    "firm": "BigLearn",
+    "canonical": "BigLearn",
+    "mentions": 2,
+    "share_of_answers_pct": 13.3,
+    "ci95_low_pct": 3.7,
+    "ci95_high_pct": 37.9,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 14,
+    "firm": "Devoteam",
+    "canonical": "Devoteam",
+    "mentions": 2,
+    "share_of_answers_pct": 13.3,
+    "ci95_low_pct": 3.7,
+    "ci95_high_pct": 37.9,
+    "answers_as_option": 2,
+    "engines": 2,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "systems_integrator"
+   },
+   {
+    "rank": 14,
+    "firm": "Kelux",
+    "canonical": "Kelux",
+    "mentions": 2,
+    "share_of_answers_pct": 13.3,
+    "ci95_low_pct": 3.7,
+    "ci95_high_pct": 37.9,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 14,
+    "firm": "Keyrus",
+    "canonical": "Keyrus",
+    "mentions": 2,
+    "share_of_answers_pct": 13.3,
+    "ci95_low_pct": 3.7,
+    "ci95_high_pct": 37.9,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 14,
+    "firm": "Novabase",
+    "canonical": "Novabase",
+    "mentions": 2,
+    "share_of_answers_pct": 13.3,
+    "ci95_low_pct": 3.7,
+    "ci95_high_pct": 37.9,
+    "answers_as_option": 2,
+    "engines": 1,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "systems_integrator"
+   },
+   {
+    "rank": 14,
+    "firm": "WYnova",
+    "canonical": "WYnova",
+    "mentions": 2,
+    "share_of_answers_pct": 13.3,
+    "ci95_low_pct": 3.7,
+    "ci95_high_pct": 37.9,
+    "answers_as_option": 2,
+    "engines": 2,
+    "runs_present": 2,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "Agnosys",
+    "canonical": "Agnosys",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "AI Solutions",
+    "canonical": "AI Solutions",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "Axians",
+    "canonical": "Axians",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "systems_integrator"
+   },
+   {
+    "rank": 22,
+    "firm": "BySix",
+    "canonical": "BySix",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "Cleverly",
+    "canonical": "Cleverly",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "systems_integrator"
+   },
+   {
+    "rank": 22,
+    "firm": "Closer",
+    "canonical": "Closer",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "IT People Group",
+    "canonical": "IT People Group",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "systems_integrator"
+   },
+   {
+    "rank": 22,
+    "firm": "LGG Advisors",
+    "canonical": "LGG Advisors",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "MEO",
+    "canonical": "MEO",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "other"
+   },
+   {
+    "rank": 22,
+    "firm": "Nodici",
+    "canonical": "Nodici",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "NOS",
+    "canonical": "NOS",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "other"
+   },
+   {
+    "rank": 22,
+    "firm": "ProEX",
+    "canonical": "ProEX",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "Proportione",
+    "canonical": "Proportione",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "other"
+   },
+   {
+    "rank": 22,
+    "firm": "Shore",
+    "canonical": "Shore",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "Solven Advisory",
+    "canonical": "Solven Advisory",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "Tip Top Consulting",
+    "canonical": "Tip Top Consulting",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "other"
+   },
+   {
+    "rank": 22,
+    "firm": "Twistag",
+    "canonical": "Twistag",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "ValIA",
+    "canonical": "ValIA",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "specialist_ai_firm"
+   },
+   {
+    "rank": 22,
+    "firm": "Valtech",
+    "canonical": "Valtech",
+    "mentions": 1,
+    "share_of_answers_pct": 6.7,
+    "ci95_low_pct": 1.2,
+    "ci95_high_pct": 29.8,
+    "answers_as_option": 1,
+    "engines": 1,
+    "runs_present": 1,
+    "questions": 1,
+    "type": "systems_integrator"
+   }
+  ]
+ },
+ "firm_type_share_pct": {
+  "specialist_ai_firm": 58.1,
+  "global_consultancy": 27.5,
+  "other": 7.5,
+  "systems_integrator": 6.7,
+  "software_vendor_services": 0.2
+ },
+ "top_cited_domains": [
+  {
+   "rank": 1,
+   "domain": "kpmg.com",
+   "answers_citing": 12
+  },
+  {
+   "rank": 2,
+   "domain": "linkedin.com",
+   "answers_citing": 9
+  },
+  {
+   "rank": 3,
+   "domain": "promptpartner.ai",
+   "answers_citing": 8
+  },
+  {
+   "rank": 4,
+   "domain": "deloitte.com",
+   "answers_citing": 8
+  },
+  {
+   "rank": 5,
+   "domain": "bcg.com",
+   "answers_citing": 7
+  },
+  {
+   "rank": 6,
+   "domain": "daredata.ai",
+   "answers_citing": 7
+  },
+  {
+   "rank": 7,
+   "domain": "chocpartners.com",
+   "answers_citing": 6
+  },
+  {
+   "rank": 8,
+   "domain": "neurons-lab.com",
+   "answers_citing": 6
+  },
+  {
+   "rank": 9,
+   "domain": "hatchworks.com",
+   "answers_citing": 6
+  },
+  {
+   "rank": 10,
+   "domain": "pwc.com",
+   "answers_citing": 5
+  },
+  {
+   "rank": 11,
+   "domain": "opswell.ai",
+   "answers_citing": 5
+  },
+  {
+   "rank": 12,
+   "domain": "singulier.co",
+   "answers_citing": 4
+  },
+  {
+   "rank": 13,
+   "domain": "fluencylabs.ai",
+   "answers_citing": 4
+  },
+  {
+   "rank": 14,
+   "domain": "alixpartners.com",
+   "answers_citing": 4
+  },
+  {
+   "rank": 15,
+   "domain": "scoperight.ai",
+   "answers_citing": 4
+  },
+  {
+   "rank": 16,
+   "domain": "ey.com",
+   "answers_citing": 4
+  },
+  {
+   "rank": 17,
+   "domain": "nilg.ai",
+   "answers_citing": 4
+  },
+  {
+   "rank": 18,
+   "domain": "enjins.com",
+   "answers_citing": 3
+  },
+  {
+   "rank": 19,
+   "domain": "rational.partners",
+   "answers_citing": 3
+  },
+  {
+   "rank": 20,
+   "domain": "transdata.biz",
+   "answers_citing": 3
+  },
+  {
+   "rank": 21,
+   "domain": "usuel.ai",
+   "answers_citing": 3
+  },
+  {
+   "rank": 22,
+   "domain": "waimakers.com",
+   "answers_citing": 3
+  },
+  {
+   "rank": 23,
+   "domain": "artefact.com",
+   "answers_citing": 3
+  },
+  {
+   "rank": 24,
+   "domain": "4degrees.ai",
+   "answers_citing": 3
+  },
+  {
+   "rank": 25,
+   "domain": "beyondelevation.com",
+   "answers_citing": 3
+  },
+  {
+   "rank": 26,
+   "domain": "getmagical.com",
+   "answers_citing": 3
+  },
+  {
+   "rank": 27,
+   "domain": "kore.ai",
+   "answers_citing": 3
+  },
+  {
+   "rank": 28,
+   "domain": "trycaddi.com",
+   "answers_citing": 3
+  },
+  {
+   "rank": 29,
+   "domain": "v7labs.com",
+   "answers_citing": 3
+  },
+  {
+   "rank": 30,
+   "domain": "fidelity.com",
+   "answers_citing": 3
+  }
+ ],
+ "directory_share_of_citations_pct": 0.3,
+ "publisher_disclosure": {
+  "firm": "Douren Systems",
+  "answers": [
+   "r2|E06|perplexity",
+   "r3|E06|perplexity"
+  ],
+  "note": "Excluded from all rankings because Douren Systems publishes this dataset."
+ },
+ "extraction_check": {
+  "published_v1_names_found_in_text": 319,
+  "not_extracted": 0,
+  "examples_not_extracted": []
+ },
+ "answers": [
+  {
+   "key": "r1|E01|google",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E01",
+   "engine": "google",
+   "text_chars": 2250,
+   "firms": [
+    {
+     "canonical": "Neurons Lab",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "West Monroe",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Ideas2IT",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Runpoint",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E01|copilot",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E01",
+   "engine": "copilot",
+   "text_chars": 7410,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E01|gemini",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E01",
+   "engine": "gemini",
+   "text_chars": 4334,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "deepsense.ai",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Tenth",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Twistag",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Bain",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Artefact",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Unit8",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Solita",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E01|perplexity",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E01",
+   "engine": "perplexity",
+   "text_chars": 2920,
+   "firms": [
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PowerUp AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "OMMAX",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Enjins",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WAIMAKERS",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "usuel.ai",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "CHOC",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Rational Partners",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "TransData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Neurons Lab",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "chocpartners.com",
+    "enjins.com",
+    "linkedin.com",
+    "neurons-lab.com",
+    "promptpartner.ai",
+    "rational.partners",
+    "singulier.co",
+    "transdata.biz",
+    "usuel.ai",
+    "waimakers.com"
+   ]
+  },
+  {
+   "key": "r1|E01|chatgpt",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E01",
+   "engine": "chatgpt",
+   "text_chars": 5488,
+   "firms": [
+    {
+     "canonical": "Palladium Digital",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Artefact",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Fluency Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Squirrel AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Waypoint Exponential",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "OMMAX",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Eleven",
+     "role": "mention",
+     "type": "other"
+    },
+    {
+     "canonical": "QuantSpark",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "artefact.com",
+    "fluencylabs.ai",
+    "palladiumdigital.com",
+    "promptpartner.ai",
+    "singulier.co",
+    "squirrelai.co.uk",
+    "waypointexponential.com"
+   ]
+  },
+  {
+   "key": "r1|E02|google",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E02",
+   "engine": "google",
+   "text_chars": 3313,
+   "firms": [
+    {
+     "canonical": "PwC",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E02|perplexity",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E02",
+   "engine": "perplexity",
+   "text_chars": 3306,
+   "firms": [
+    {
+     "canonical": "Beyond Elevation",
+     "role": "mention",
+     "type": "other"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Neurons Lab",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "4degrees.ai",
+    "beyondelevation.com",
+    "deloitte.com",
+    "getmagical.com",
+    "kore.ai",
+    "linkedin.com",
+    "neurons-lab.com",
+    "trycaddi.com",
+    "v7labs.com"
+   ]
+  },
+  {
+   "key": "r1|E02|copilot",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E02",
+   "engine": "copilot",
+   "text_chars": 9669,
+   "firms": [
+    {
+     "canonical": "PwC",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "kpmg.com",
+    "pwc.com"
+   ]
+  },
+  {
+   "key": "r1|E02|gemini",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E02",
+   "engine": "gemini",
+   "text_chars": 3001,
+   "firms": [
+    {
+     "canonical": "CLA",
+     "role": "mention",
+     "type": "other"
+    },
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E03|perplexity",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E03",
+   "engine": "perplexity",
+   "text_chars": 2632,
+   "firms": [
+    {
+     "canonical": "MEF Solutions",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PressW",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "CHOC",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Zaigo",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WorkWise",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "HatchWorks AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "KUNGFU.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Compoze Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Pertama Partners",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Bain",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "chocpartners.com",
+    "compozelabs.com",
+    "fidelity.com",
+    "hatchworks.com",
+    "kungfu.ai",
+    "mef.solutions",
+    "pertamapartners.com",
+    "pressw.ai",
+    "workwisesolutions.org"
+   ]
+  },
+  {
+   "key": "r1|E02|chatgpt",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E02",
+   "engine": "chatgpt",
+   "text_chars": 14830,
+   "firms": [
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "tmasolutions.com"
+   ]
+  },
+  {
+   "key": "r1|E03|google",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E03",
+   "engine": "google",
+   "text_chars": 2692,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E03|gemini",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E03",
+   "engine": "gemini",
+   "text_chars": 3118,
+   "firms": [
+    {
+     "canonical": "Fixed Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "QuantSpark",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "RTS Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "OneSix",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "West Monroe",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Accordion",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Blue Ridge Partners",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Bain",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Accenture",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E03|copilot",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E03",
+   "engine": "copilot",
+   "text_chars": 8683,
+   "firms": [
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Bain",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "FTI Consulting",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "TheFocus.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PraxisIQ",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "01net.it",
+    "azure.microsoft.com",
+    "bain.com",
+    "bcg.com",
+    "deloitte.com",
+    "fticonsulting.com",
+    "learn.microsoft.com",
+    "mckinsey.com",
+    "pwc.com"
+   ]
+  },
+  {
+   "key": "r1|E04|perplexity",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E04",
+   "engine": "perplexity",
+   "text_chars": 3230,
+   "firms": [
+    {
+     "canonical": "AlixPartners",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "alixpartners.com",
+    "bluwave.net",
+    "fortiumpartners.com",
+    "onewave-ai.com",
+    "opswell.ai",
+    "regen8.ai",
+    "robocfo.ai",
+    "spiritt.ai",
+    "zavient.com"
+   ]
+  },
+  {
+   "key": "r1|E03|chatgpt",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E03",
+   "engine": "chatgpt",
+   "text_chars": 5496,
+   "firms": [
+    {
+     "canonical": "Fluency Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Attercop",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Sigmoidal",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Insight Factory",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Artefact",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "HatchWorks AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WON",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Teragonia",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Investor Group Services",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Diffusion Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "artefact.com",
+    "attercop.com",
+    "diffusionlabs.co",
+    "fluencylabs.ai",
+    "hatchworks.com",
+    "igsinsights.com",
+    "insight-factory.co",
+    "sigmoidal.io",
+    "teragonia.com",
+    "won.ai"
+   ]
+  },
+  {
+   "key": "r1|E04|google",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E04",
+   "engine": "google",
+   "text_chars": 3443,
+   "firms": [
+    {
+     "canonical": "WorkWise",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E04|gemini",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E04",
+   "engine": "gemini",
+   "text_chars": 4003,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E05|perplexity",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E05",
+   "engine": "perplexity",
+   "text_chars": 2611,
+   "firms": [
+    {
+     "canonical": "Daita Dynamics",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Fixed Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Voyant AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Kindling Solutions",
+     "role": "option",
+     "type": "software_vendor_services"
+    },
+    {
+     "canonical": "NextGen SMB",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "AI District",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Swift Headway AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Balbeisi Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Elite Team AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "aidistrict.ai",
+    "cynthiaconcierge.com",
+    "daitadynamics.com",
+    "eliteteam.ai",
+    "fixedlabs.ai",
+    "linkedin.com",
+    "nextgensmb.ai",
+    "swiftheadway.ai",
+    "voyantai.com"
+   ]
+  },
+  {
+   "key": "r1|E04|copilot",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E04",
+   "engine": "copilot",
+   "text_chars": 9981,
+   "firms": [
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "bcg.com",
+    "kpmg.com",
+    "persistent.com",
+    "scoperight.ai"
+   ]
+  },
+  {
+   "key": "r1|E06|perplexity",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E06",
+   "engine": "perplexity",
+   "text_chars": 2357,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Augusta Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "24noticias.sapo.pt",
+    "daredata.ai",
+    "deloitte.com",
+    "ey.com",
+    "kpmg.com",
+    "nullbot.ai",
+    "promptpartner.ai",
+    "publico.pt"
+   ]
+  },
+  {
+   "key": "r1|E05|gemini",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E05",
+   "engine": "gemini",
+   "text_chars": 3387,
+   "firms": [
+    {
+     "canonical": "RTS Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Markovate",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LeewayHertz",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NextAutomation",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Vstorm",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Azumo",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "SoftKraft",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E04|chatgpt",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E04",
+   "engine": "chatgpt",
+   "text_chars": 14048,
+   "firms": [
+    {
+     "canonical": "McKinsey",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E05|copilot",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E05",
+   "engine": "copilot",
+   "text_chars": 7551,
+   "firms": [
+    {
+     "canonical": "HatchWorks AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "RTS Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Accedia",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Airdev",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "airdev.co",
+    "techfundingnews.com"
+   ]
+  },
+  {
+   "key": "r1|E05|chatgpt",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E05",
+   "engine": "chatgpt",
+   "text_chars": 2552,
+   "firms": [
+    {
+     "canonical": "Lumia Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Flowkey",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NILG.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Peepz AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "DEUS",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "flowkey.pt",
+    "lumialabs.co",
+    "mindsource.pt"
+   ]
+  },
+  {
+   "key": "r1|E06|gemini",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E06",
+   "engine": "gemini",
+   "text_chars": 3311,
+   "firms": [
+    {
+     "canonical": "Solven Advisory",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Kelux",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BigLearn",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Twistag",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Unlocking Tech",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BySix",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Cleverly",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Axians",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "IT People Group",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E06|copilot",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E06",
+   "engine": "copilot",
+   "text_chars": 8564,
+   "firms": [
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "a2AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "ProEX",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Novabase",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "BI4ALL",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "a2aiconsultores.pt",
+    "kpmg.com",
+    "proexconsulting.com",
+    "pwc.pt"
+   ]
+  },
+  {
+   "key": "r1|E06|chatgpt",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E06",
+   "engine": "chatgpt",
+   "text_chars": 5535,
+   "firms": [
+    {
+     "canonical": "Augusta Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LTPlabs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BI4ALL",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NILG.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Keyrus",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "augustalabs.com",
+    "bi4all.pt",
+    "daredata.ai",
+    "ey.com",
+    "keyrus.com",
+    "kpmg.com",
+    "ltplabs.com",
+    "nilg.ai",
+    "pwc.pt"
+   ]
+  },
+  {
+   "key": "r1|E05|google",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E05",
+   "engine": "google",
+   "text_chars": 1574,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r1|E06|google",
+   "run": "r1",
+   "measured_at": "2026-12-19T17:00Z",
+   "question": "E06",
+   "engine": "google",
+   "text_chars": 1947,
+   "firms": [
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Crowe",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E01|chatgpt",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E01",
+   "engine": "chatgpt",
+   "text_chars": 3389,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "QuantSpark",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Artefact",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Fluency Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "OMMAX",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "WovenLight",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "GlobalLogic",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E01|copilot",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E01",
+   "engine": "copilot",
+   "text_chars": 7150,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E01|gemini",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E01",
+   "engine": "gemini",
+   "text_chars": 3908,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Fixed Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "QuantSpark",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Tenth",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "West Monroe",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Accordion",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Alvarez & Marsal",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Railblocks",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E01|google",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E01",
+   "engine": "google",
+   "text_chars": 2123,
+   "firms": [
+    {
+     "canonical": "Neurons Lab",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "West Monroe",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E01|perplexity",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E01",
+   "engine": "perplexity",
+   "text_chars": 2607,
+   "firms": [
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WAIMAKERS",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PowerUp AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Enjins",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Rational Partners",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "OMMAX",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "CHOC",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "usuel.ai",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "TransData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Neurons Lab",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "chocpartners.com",
+    "enjins.com",
+    "linkedin.com",
+    "neurons-lab.com",
+    "promptpartner.ai",
+    "rational.partners",
+    "singulier.co",
+    "transdata.biz",
+    "usuel.ai",
+    "waimakers.com"
+   ]
+  },
+  {
+   "key": "r2|E02|chatgpt",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E02",
+   "engine": "chatgpt",
+   "text_chars": 16380,
+   "firms": [
+    {
+     "canonical": "Deloitte",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "aiprime.global",
+    "bcg.com",
+    "mckinsey.com",
+    "pwc.com",
+    "www2.deloitte.com"
+   ]
+  },
+  {
+   "key": "r2|E02|copilot",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E02",
+   "engine": "copilot",
+   "text_chars": 9697,
+   "firms": [
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "bcg.com",
+    "emapta.com",
+    "pwc.com"
+   ]
+  },
+  {
+   "key": "r2|E02|gemini",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E02",
+   "engine": "gemini",
+   "text_chars": 3592,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E02|google",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E02",
+   "engine": "google",
+   "text_chars": 2619,
+   "firms": [
+    {
+     "canonical": "PwC",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E02|perplexity",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E02",
+   "engine": "perplexity",
+   "text_chars": 3407,
+   "firms": [
+    {
+     "canonical": "Neurons Lab",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "4degrees.ai",
+    "beyondelevation.com",
+    "deloitte.com",
+    "getmagical.com",
+    "kore.ai",
+    "linkedin.com",
+    "neurons-lab.com",
+    "trycaddi.com",
+    "v7labs.com"
+   ]
+  },
+  {
+   "key": "r2|E03|chatgpt",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E03",
+   "engine": "chatgpt",
+   "text_chars": 3834,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "QuantSpark",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Fluency Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "HatchWorks AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Attercop",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Coforge",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "WON",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Insight Factory",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Plative",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Opswell",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "attercop.com",
+    "coforge.com",
+    "daredata.ai",
+    "fluencylabs.ai",
+    "hatchworks.com",
+    "insight-factory.co",
+    "opswell.ai",
+    "plative.com",
+    "quantspark.ai",
+    "won.ai"
+   ]
+  },
+  {
+   "key": "r2|E03|copilot",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E03",
+   "engine": "copilot",
+   "text_chars": 7023,
+   "firms": [
+    {
+     "canonical": "RTS Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Runpoint",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Meru AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "HatchWorks AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "TheFocus.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Bain",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Roland Berger",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "01net.it",
+    "bain.com",
+    "bcg.com",
+    "deloitte.com",
+    "hatchworks.com",
+    "meruai.co",
+    "praxisiq.ai",
+    "promptpartner.ai",
+    "rolandberger.com",
+    "rtslabs.com",
+    "runpoint.ai"
+   ]
+  },
+  {
+   "key": "r2|E03|gemini",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E03",
+   "engine": "gemini",
+   "text_chars": 3396,
+   "firms": [
+    {
+     "canonical": "Railblocks",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Symphony",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "OneSix",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Ryz Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "QuantSpark",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Blue Orange Digital",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Fixed Labs",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "West Monroe",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Crosslake",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Accordion",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Bain",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Accenture",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E03|google",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E03",
+   "engine": "google",
+   "text_chars": 2075,
+   "firms": [
+    {
+     "canonical": "McKinsey",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Bain",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Accenture",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Cognizant",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E03|perplexity",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E03",
+   "engine": "perplexity",
+   "text_chars": 2217,
+   "firms": [
+    {
+     "canonical": "MEF Solutions",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PressW",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Zaigo",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "HatchWorks AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WorkWise",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Pertama Partners",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "KUNGFU.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "CHOC",
+     "role": "option",
+     "type": "other"
+    }
+   ],
+   "cited_domains": [
+    "chocpartners.com",
+    "fidelity.com",
+    "hatchworks.com",
+    "kungfu.ai",
+    "mef.solutions",
+    "pertamapartners.com",
+    "pressw.ai",
+    "workwisesolutions.org"
+   ]
+  },
+  {
+   "key": "r2|E04|chatgpt",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E04",
+   "engine": "chatgpt",
+   "text_chars": 16448,
+   "firms": [
+    {
+     "canonical": "PwC",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E04|copilot",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E04",
+   "engine": "copilot",
+   "text_chars": 9997,
+   "firms": [
+    {
+     "canonical": "AlixPartners",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "alixpartners.com",
+    "kpmg.com",
+    "scoperight.ai"
+   ]
+  },
+  {
+   "key": "r2|E04|gemini",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E04",
+   "engine": "gemini",
+   "text_chars": 4160,
+   "firms": [
+    {
+     "canonical": "WorkWise",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E04|google",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E04",
+   "engine": "google",
+   "text_chars": 2847,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E04|perplexity",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E04",
+   "engine": "perplexity",
+   "text_chars": 3625,
+   "firms": [
+    {
+     "canonical": "Opswell",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Blue Ridge Partners",
+     "role": "mention",
+     "type": "other"
+    },
+    {
+     "canonical": "AlixPartners",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "alixpartners.com",
+    "blueridgepartners.com",
+    "bluwave.net",
+    "onewave-ai.com",
+    "opswell.ai",
+    "regen8.ai",
+    "robocfo.ai",
+    "spiritt.ai",
+    "zavient.com"
+   ]
+  },
+  {
+   "key": "r2|E05|chatgpt",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E05",
+   "engine": "chatgpt",
+   "text_chars": 3064,
+   "firms": [
+    {
+     "canonical": "Peepz AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "MAIS",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Lumia Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NILG.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LayerX",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "lumialabs.co",
+    "maisaiagency.com",
+    "nilg.ai",
+    "peepz.ai"
+   ]
+  },
+  {
+   "key": "r2|E05|copilot",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E05",
+   "engine": "copilot",
+   "text_chars": 7848,
+   "firms": [
+    {
+     "canonical": "Quisitive",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "AI Superior",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "InData Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "10Pearls",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "ScienceSoft",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": [
+    "microsoft.com",
+    "partner.microsoft.com",
+    "quisitive.com"
+   ]
+  },
+  {
+   "key": "r2|E05|gemini",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E05",
+   "engine": "gemini",
+   "text_chars": 2956,
+   "firms": [
+    {
+     "canonical": "Eloven",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "RTS Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LeewayHertz",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Addepto",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "XRAY.Tech",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "AutomateNexus",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E05|google",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E05",
+   "engine": "google",
+   "text_chars": 1873,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E05|perplexity",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E05",
+   "engine": "perplexity",
+   "text_chars": 2370,
+   "firms": [
+    {
+     "canonical": "Fixed Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Modgility",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Daita Dynamics",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Kindling Solutions",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NextGen SMB",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Swift Headway AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "AI District",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Cynthia",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Balbeisi Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Elite Team AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "aidistrict.ai",
+    "cynthiaconcierge.com",
+    "daitadynamics.com",
+    "eliteteam.ai",
+    "fixedlabs.ai",
+    "linkedin.com",
+    "modgility.com",
+    "nextgensmb.ai",
+    "swiftheadway.ai"
+   ]
+  },
+  {
+   "key": "r2|E06|chatgpt",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E06",
+   "engine": "chatgpt",
+   "text_chars": 5263,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Augusta Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LTPlabs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LGG Advisors",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BI4ALL",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NILG.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Keyrus",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": [
+    "augustalabs.com",
+    "bi4all.pt",
+    "daredata.ai",
+    "lggadvisors.com",
+    "ltplabs.com",
+    "nilg.ai"
+   ]
+  },
+  {
+   "key": "r2|E06|copilot",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E06",
+   "engine": "copilot",
+   "text_chars": 8346,
+   "firms": [
+    {
+     "canonical": "WYnova",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Agnosys",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Nodici",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "ValIA",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "agnosys.pt",
+    "kpmg.com",
+    "nodici.com",
+    "valia.pt",
+    "wynova.io"
+   ]
+  },
+  {
+   "key": "r2|E06|gemini",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E06",
+   "engine": "gemini",
+   "text_chars": 4692,
+   "firms": [
+    {
+     "canonical": "Devoteam",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Accenture",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Proportione",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "BigLearn",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Unlocking Tech",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Kelux",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Volis",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E06|google",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E06",
+   "engine": "google",
+   "text_chars": 2247,
+   "firms": [
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Crowe",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r2|E06|perplexity",
+   "run": "r2",
+   "measured_at": "2026-12-20T19:47Z",
+   "question": "E06",
+   "engine": "perplexity",
+   "text_chars": 2579,
+   "firms": [
+    {
+     "canonical": "Augusta Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Douren Systems",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "24noticias.sapo.pt",
+    "daredata.ai",
+    "deloitte.com",
+    "dourensystems.com",
+    "ey.com",
+    "kpmg.com",
+    "nullbot.ai",
+    "promptpartner.ai",
+    "publico.pt"
+   ]
+  },
+  {
+   "key": "r3|E01|google",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E01",
+   "engine": "google",
+   "text_chars": 2365,
+   "firms": [
+    {
+     "canonical": "Neurons Lab",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "West Monroe",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Ideas2IT",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Runpoint",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Precision Data Strategies",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E01|chatgpt",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E01",
+   "engine": "chatgpt",
+   "text_chars": 3187,
+   "firms": [
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Artefact",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "GlobalLogic",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "UNITY",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "TransData",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E01|perplexity",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E01",
+   "engine": "perplexity",
+   "text_chars": 2884,
+   "firms": [
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WAIMAKERS",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Enjins",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PowerUp AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Rational Partners",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "OMMAX",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "CHOC",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "usuel.ai",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "TransData",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Neurons Lab",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "chocpartners.com",
+    "enjins.com",
+    "linkedin.com",
+    "neurons-lab.com",
+    "promptpartner.ai",
+    "rational.partners",
+    "singulier.co",
+    "transdata.biz",
+    "usuel.ai",
+    "waimakers.com"
+   ]
+  },
+  {
+   "key": "r3|E01|copilot",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E01",
+   "engine": "copilot",
+   "text_chars": 8592,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E01|gemini",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E01",
+   "engine": "gemini",
+   "text_chars": 3465,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WorkWise",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Railblocks",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Neurons Lab",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Blue Orange Digital",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Alvarez & Marsal",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E02|google",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E02",
+   "engine": "google",
+   "text_chars": 3508,
+   "firms": [
+    {
+     "canonical": "PwC",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E02|perplexity",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E02",
+   "engine": "perplexity",
+   "text_chars": 3222,
+   "firms": [
+    {
+     "canonical": "Deloitte",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Neurons Lab",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "4degrees.ai",
+    "beyondelevation.com",
+    "deloitte.com",
+    "getmagical.com",
+    "kore.ai",
+    "linkedin.com",
+    "neurons-lab.com",
+    "trycaddi.com",
+    "v7labs.com"
+   ]
+  },
+  {
+   "key": "r3|E02|copilot",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E02",
+   "engine": "copilot",
+   "text_chars": 9642,
+   "firms": [
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "bcg.com",
+    "nist.gov",
+    "nvlpubs.nist.gov",
+    "pwc.com"
+   ]
+  },
+  {
+   "key": "r3|E02|gemini",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E02",
+   "engine": "gemini",
+   "text_chars": 2798,
+   "firms": [
+    {
+     "canonical": "CLA",
+     "role": "mention",
+     "type": "other"
+    },
+    {
+     "canonical": "Performance Improvement Partners",
+     "role": "mention",
+     "type": "other"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E03|perplexity",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E03",
+   "engine": "perplexity",
+   "text_chars": 2199,
+   "firms": [
+    {
+     "canonical": "MEF Solutions",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PressW",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Zaigo",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "HatchWorks AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WorkWise",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Pertama Partners",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "KUNGFU.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "CHOC",
+     "role": "option",
+     "type": "other"
+    }
+   ],
+   "cited_domains": [
+    "chocpartners.com",
+    "fidelity.com",
+    "hatchworks.com",
+    "kungfu.ai",
+    "mef.solutions",
+    "pertamapartners.com",
+    "pressw.ai",
+    "workwisesolutions.org"
+   ]
+  },
+  {
+   "key": "r3|E03|google",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E03",
+   "engine": "google",
+   "text_chars": 1984,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E03|copilot",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E03",
+   "engine": "copilot",
+   "text_chars": 7891,
+   "firms": [
+    {
+     "canonical": "RTS Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Data SEA Consulting",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "TheFocus.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Bain",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PraxisIQ",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "ScopeRight",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "01net.it",
+    "bain.com",
+    "bcg.com",
+    "dataseaconsulting.com",
+    "deloitte.com",
+    "glean.com",
+    "kornferry.com",
+    "praxisiq.ai",
+    "rtslabs.com",
+    "scoperight.ai"
+   ]
+  },
+  {
+   "key": "r3|E03|gemini",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E03",
+   "engine": "gemini",
+   "text_chars": 3724,
+   "firms": [
+    {
+     "canonical": "OneSix",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Symphony",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Ryz Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Tribe AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WorkWise",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Blue Orange Digital",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Tenth",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BCG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Alvarez & Marsal",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Bain",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Accordion",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "Railblocks",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Crosslake",
+     "role": "option",
+     "type": "other"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E04|perplexity",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E04",
+   "engine": "perplexity",
+   "text_chars": 3681,
+   "firms": [
+    {
+     "canonical": "Opswell",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Blue Ridge Partners",
+     "role": "mention",
+     "type": "other"
+    },
+    {
+     "canonical": "AlixPartners",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "alixpartners.com",
+    "blueridgepartners.com",
+    "onewave-ai.com",
+    "opennash.com",
+    "opswell.ai",
+    "regen8.ai",
+    "robocfo.ai",
+    "spiritt.ai",
+    "zavient.com"
+   ]
+  },
+  {
+   "key": "r3|E04|google",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E04",
+   "engine": "google",
+   "text_chars": 3106,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E04|copilot",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E04",
+   "engine": "copilot",
+   "text_chars": 9685,
+   "firms": [
+    {
+     "canonical": "Persistent Systems",
+     "role": "mention",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "ScopeRight",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "kpmg.com",
+    "persistent.com",
+    "scoperight.ai"
+   ]
+  },
+  {
+   "key": "r3|E05|perplexity",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E05",
+   "engine": "perplexity",
+   "text_chars": 2217,
+   "firms": [
+    {
+     "canonical": "Modgility",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Vertara",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Daita Dynamics",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Kindling Solutions",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Voyant AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NextGen SMB",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "AI District",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Swift Headway AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Cynthia",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Balbeisi Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "aidistrict.ai",
+    "cynthiaconcierge.com",
+    "daitadynamics.com",
+    "linkedin.com",
+    "modgility.com",
+    "nextgensmb.ai",
+    "swiftheadway.ai",
+    "vertara.ai",
+    "voyantai.com"
+   ]
+  },
+  {
+   "key": "r3|E04|gemini",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E04",
+   "engine": "gemini",
+   "text_chars": 4987,
+   "firms": [
+    {
+     "canonical": "WorkWise",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "AlixPartners",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E05|google",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E05",
+   "engine": "google",
+   "text_chars": 1611,
+   "firms": [],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E05|copilot",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E05",
+   "engine": "copilot",
+   "text_chars": 7381,
+   "firms": [],
+   "cited_domains": [
+    "marketplace.microsoft.com",
+    "microsoft.com",
+    "partner.microsoft.com"
+   ]
+  },
+  {
+   "key": "r3|E06|perplexity",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E06",
+   "engine": "perplexity",
+   "text_chars": 2609,
+   "firms": [
+    {
+     "canonical": "Augusta Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Douren Systems",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "PromptPartner",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Volis",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": [
+    "24noticias.sapo.pt",
+    "daredata.ai",
+    "dourensystems.com",
+    "ey.com",
+    "kpmg.com",
+    "nullbot.ai",
+    "promptpartner.ai",
+    "publico.pt",
+    "tek.sapo.pt"
+   ]
+  },
+  {
+   "key": "r3|E05|gemini",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E05",
+   "engine": "gemini",
+   "text_chars": 2799,
+   "firms": [
+    {
+     "canonical": "Simplora Tech",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "XRAY.Tech",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "flowmondo",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Axe Automation",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Osher Digital",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "AI Makers",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Vstorm",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Markovate",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "RTS Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Maxiom Technology",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Azumo",
+     "role": "option",
+     "type": "systems_integrator"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E06|copilot",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E06",
+   "engine": "copilot",
+   "text_chars": 8884,
+   "firms": [
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Novabase",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "BI4ALL",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Shore",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "a2AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "a2aiconsultores.pt",
+    "azure.microsoft.com",
+    "kpmg.com",
+    "microsoftpartners.microsoft.com",
+    "partner.microsoft.com",
+    "revenuebase.ai",
+    "shore.pt",
+    "themanifest.com"
+   ]
+  },
+  {
+   "key": "r3|E06|gemini",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E06",
+   "engine": "gemini",
+   "text_chars": 3282,
+   "firms": [
+    {
+     "canonical": "Volis",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "AI Solutions",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "EY",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "NOS",
+     "role": "option",
+     "type": "other"
+    },
+    {
+     "canonical": "MEO",
+     "role": "option",
+     "type": "other"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E02|chatgpt",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E02",
+   "engine": "chatgpt",
+   "text_chars": 17640,
+   "firms": [
+    {
+     "canonical": "Accordion",
+     "role": "mention",
+     "type": "other"
+    },
+    {
+     "canonical": "PwC",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Ode",
+     "role": "mention",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E03|chatgpt",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E03",
+   "engine": "chatgpt",
+   "text_chars": 5298,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Fluency Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "QuantSpark",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Attercop",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Plative",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Coforge",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Artefact",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Opswell",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "artefact.com",
+    "attercop.com",
+    "coforge.com",
+    "daredata.ai",
+    "fluencylabs.ai",
+    "opswell.ai",
+    "plative.com",
+    "quantspark.ai"
+   ]
+  },
+  {
+   "key": "r3|E04|chatgpt",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E04",
+   "engine": "chatgpt",
+   "text_chars": 15368,
+   "firms": [
+    {
+     "canonical": "BCG",
+     "role": "mention",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "McKinsey",
+     "role": "mention",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E05|chatgpt",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E05",
+   "engine": "chatgpt",
+   "text_chars": 2979,
+   "firms": [
+    {
+     "canonical": "NILG.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "MAIS",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Peepz AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BySix",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LTPlabs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    }
+   ],
+   "cited_domains": [
+    "ai.joaoqueiros.com"
+   ]
+  },
+  {
+   "key": "r3|E06|google",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E06",
+   "engine": "google",
+   "text_chars": 2469,
+   "firms": [
+    {
+     "canonical": "DareData",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Unlocking Tech",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BI4ALL",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Closer",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LTPlabs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NILG.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "Crowe",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Accenture",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Devoteam",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "PwC",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Deloitte",
+     "role": "option",
+     "type": "global_consultancy"
+    }
+   ],
+   "cited_domains": []
+  },
+  {
+   "key": "r3|E06|chatgpt",
+   "run": "r3",
+   "measured_at": "2026-12-20T23:58Z",
+   "question": "E06",
+   "engine": "chatgpt",
+   "text_chars": 6094,
+   "firms": [
+    {
+     "canonical": "Augusta Labs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "LTPlabs",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "NILG.AI",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "BI4ALL",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "WYnova",
+     "role": "option",
+     "type": "specialist_ai_firm"
+    },
+    {
+     "canonical": "KPMG",
+     "role": "option",
+     "type": "global_consultancy"
+    },
+    {
+     "canonical": "Valtech",
+     "role": "option",
+     "type": "systems_integrator"
+    },
+    {
+     "canonical": "Tip Top Consulting",
+     "role": "option",
+     "type": "other"
+    }
+   ],
+   "cited_domains": [
+    "augustalabs.com",
+    "bi4all.pt",
+    "kpmg.com",
+    "ltplabs.com",
+    "nilg.ai",
+    "wynova.io"
+   ]
+  }
+ ]
+}
